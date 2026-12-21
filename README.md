@@ -37,10 +37,10 @@ Blog & Talks
 Blog: yourblog.example.com
 Talks: Talk title — Conference, Year
 Get in touch
-Website: https://yourwebsite.example.com
+Website: https://yastouch-portfolio-v3.vercel.app
 Twitter: @yourhandle
 LinkedIn: Your Name
-Email: you@example.com
+Email:  adekunleyasir37@gmail.com
 Prefer one contact method? Let me know and I'll highlight it.
 How you can help
 If you like my work:
